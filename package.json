@@ -5,7 +5,11 @@
   "type": "module",
   "description": "Serverless Node.js backend API for Project 2, ready to deploy on Vercel.",
   "scripts": {
-    "dev": "vercel dev",
+    "start": "node server.js",
+    "dev": "node server.js",
     "test": "node test-handler.js"
+  },
+  "dependencies": {
+    "express": "^5.2.1"
   }
 }
