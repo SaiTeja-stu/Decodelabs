@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Decodelabs | Premium Web & AI Development Agency</title>
+    <meta name="description" content="Decodelabs crafts high-performance web applications, custom AI systems, and responsive digital products for modern enterprises.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Background glow elements for futuristic aesthetic -->
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+    <div class="blob blob-3"></div>
+
+    <!-- Header / Navbar -->
+    <header class="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">
+                <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <rect width="32" height="32" rx="8" fill="url(#logo-gradient)"/>
+                    <path d="M9 22V10H13.5C15.9853 10 18 12.0147 18 14.5C18 16.9853 15.9853 19 13.5 19H11V22H9Z" fill="white"/>
+                    <path d="M16 22L21 10H23L18 22H16Z" fill="white" opacity="0.8"/>
+                    <defs>
+                        <linearGradient id="logo-gradient" x1="0" y1="0" x2="32" y2="32" gradientUnits="userSpaceOnUse">
+                            <stop stop-color="#6366F1"/>
+                            <stop offset="1" stop-color="#06B6D4"/>
+                        </linearGradient>
+                    </defs>
+                </svg>
+                <span>Decodelabs</span>
+            </a>
+            
+            <nav class="nav-menu" id="nav-menu">
+                <ul class="nav-list">
+                    <li><a href="#services" class="nav-link">Services</a></li>
+                    <li><a href="#estimator" class="nav-link">Cost Estimator</a></li>
+                    <li><a href="#features" class="nav-link">Why Us</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+                <div class="nav-cta-mobile">
+                    <a href="#estimator" class="btn btn-secondary">Get Estimate</a>
+                </div>
+            </nav>
+
+            <div class="nav-actions">
+                <a href="#estimator" class="btn btn-primary nav-cta">Get Estimate</a>
+                <button class="menu-toggle" id="menu-toggle" aria-label="Toggle Navigation Menu">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero-section">
+            <div class="hero-container">
+                <div class="hero-content">
+                    <div class="badge">
+                        <span class="badge-dot"></span>
+                        <span>Now accepting Q3 projects</span>
+                    </div>
+                    <h1 class="hero-title">
+                        Engineered to <span class="gradient-text">Scale</span>.<br>
+                        Crafted to <span class="gradient-text">Inspire</span>.
+                    </h1>
+                    <p class="hero-description">
+                        We build next-generation web platforms and intelligent AI agents. From concept to production, we combine pristine code with beautiful designs.
+                    </p>
+                    <div class="hero-actions">
+                        <a href="#estimator" class="btn btn-primary">Start Estimator</a>
+                        <a href="#services" class="btn btn-secondary">Explore Services</a>
+                    </div>
+                </div>
+
+                <div class="hero-visual">
+                    <div class="terminal-card">
+                        <div class="terminal-header">
+                            <div class="terminal-dots">
+                                <span class="dot red"></span>
+                                <span class="dot yellow"></span>
+                                <span class="dot green"></span>
+                            </div>
+                            <span class="terminal-title">decodelabs --init</span>
+                        </div>
+                        <div class="terminal-body">
+                            <div class="code-line"><span class="code-comment">// Initialize decodelabs pipeline</span></div>
+                            <div class="code-line"><span class="code-keyword">const</span> decodelabs = <span class="code-function">require</span>(<span class="code-string">'decodelabs-engine'</span>);</div>
+                            <div class="code-line"><span class="code-keyword">const</span> project = <span class="code-keyword">new</span> <span class="code-class">decodelabs.Project</span>({</div>
+                            <div class="code-line indent-1">name: <span class="code-string">"Next-Gen SaaS"</span>,</div>
+                            <div class="code-line indent-1">stack: [<span class="code-string">"React"</span>, <span class="code-string">"Node"</span>, <span class="code-string">"AI Agents"</span>],</div>
+                            <div class="code-line indent-1">responsive: <span class="code-boolean">true</span></div>
+                            <div class="code-line">});</div>
+                            <div class="code-line"></div>
+                            <div class="code-line"><span class="code-comment">// Output:</span></div>
+                            <div class="code-line console-output" id="terminal-typing-text">> </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section class="services-section" id="services">
+            <div class="section-container">
+                <div class="section-header">
+                    <h2 class="section-title">High-Performance Capabilities</h2>
+                    <p class="section-subtitle">We build everything with speed, scalability, and design as core pillars.</p>
+                </div>
+
+                <div class="services-grid">
+                    <!-- Card 1 -->
+                    <div class="service-card">
+                        <div class="card-glow"></div>
+                        <div class="service-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <rect x="2" y="3" width="20" height="14" rx="2" ry="2"/>
+                                <line x1="8" y1="21" x2="16" y2="21"/>
+                                <line x1="12" y1="17" x2="12" y2="21"/>
+                            </svg>
+                        </div>
+                        <h3 class="service-title">Fullstack Web App</h3>
+                        <p class="service-desc">Responsive web interfaces powered by React, Next.js, and robust backends built to handle million+ requests.</p>
+                    </div>
+
+                    <!-- Card 2 -->
+                    <div class="service-card">
+                        <div class="card-glow"></div>
+                        <div class="service-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <circle cx="12" cy="12" r="10"/>
+                                <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
+                                <path d="M2 12h20"/>
+                            </svg>
+                        </div>
+                        <h3 class="service-title">AI Agent Integration</h3>
+                        <p class="service-desc">Leverage large language models to automate workflows, personalize customer journeys, and build intelligent features.</p>
+                    </div>
+
+                    <!-- Card 3 -->
+                    <div class="service-card">
+                        <div class="card-glow"></div>
+                        <div class="service-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M12 2L2 7l10 5 10-5-10-5z"/>
+                                <path d="M2 17l10 5 10-5"/>
+                                <path d="M2 12l10 5 10-5"/>
+                            </svg>
+                        </div>
+                        <h3 class="service-title">Cloud Infrastructure</h3>
+                        <p class="service-desc">Highly available, secure, and auto-scaling cloud setup on AWS or GCP, with CI/CD delivery pipelines.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Pricing Calculator Section -->
+        <section class="estimator-section" id="estimator">
+            <div class="section-container">
+                <div class="section-header">
+                    <h2 class="section-title">Configure Your Build</h2>
+                    <p class="section-subtitle">Tweak the parameters below to see an instant estimate for your product development.</p>
+                </div>
+
+                <div class="estimator-grid">
+                    <!-- Interactive Inputs -->
+                    <div class="estimator-controls card">
+                        <div class="control-group">
+                            <label class="control-label">Project Type</label>
+                            <div class="type-selector">
+                                <button class="type-btn active" data-type="frontend">Frontend Site</button>
+                                <button class="type-btn" data-type="fullstack">Fullstack SaaS</button>
+                                <button class="type-btn" data-type="ai-app">AI Platform</button>
+                            </div>
+                        </div>
+
+                        <div class="control-group">
+                            <div class="slider-header">
+                                <label class="control-label" for="screens-range">Scale & Complexity</label>
+                                <span class="slider-val" id="screens-val">5 pages</span>
+                            </div>
+                            <input type="range" id="screens-range" min="1" max="25" value="5" class="slider">
+                            <span class="slider-hint">Number of custom designed pages, modules, or views.</span>
+                        </div>
+
+                        <div class="control-group">
+                            <div class="slider-header">
+                                <label class="control-label" for="timeline-range">Timeline Urgency</label>
+                                <span class="slider-val" id="timeline-val">6 weeks</span>
+                            </div>
+                            <input type="range" id="timeline-range" min="2" max="12" value="6" class="slider">
+                            <span class="slider-hint">Shorter timeline requires additional dedicated engineering resources.</span>
+                        </div>
+
+                        <div class="control-group check-group">
+                            <label class="checkbox-container">
+                                <input type="checkbox" id="add-auth" checked>
+                                <span class="checkmark"></span>
+                                User Auth & Database Management
+                            </label>
+                            <label class="checkbox-container">
+                                <input type="checkbox" id="add-seo">
+                                <span class="checkmark"></span>
+                                Advanced SEO & Performance Optimization
+                            </label>
+                            <label class="checkbox-container">
+                                <input type="checkbox" id="add-support">
+                                <span class="checkmark"></span>
+                                24/7 Priority Post-Launch Support
+                            </label>
+                        </div>
+                    </div>
+
+                    <!-- Price Output Box -->
+                    <div class="estimator-output card">
+                        <div class="output-glow"></div>
+                        <h3 class="output-title">Estimated Scope</h3>
+                        
+                        <div class="pricing-display">
+                            <span class="currency">$</span>
+                            <span class="price-value" id="price-display">4,200</span>
+                            <span class="price-period">USD</span>
+                        </div>
+
+                        <div class="details-list">
+                            <div class="detail-item">
+                                <span class="detail-label">Design & Prototyping</span>
+                                <span class="detail-val" id="detail-design">Included</span>
+                            </div>
+                            <div class="detail-item">
+                                <span class="detail-label">Dev Timeline</span>
+                                <span class="detail-val" id="detail-timeline">6 Weeks</span>
+                            </div>
+                            <div class="detail-item">
+                                <span class="detail-label">Support SLA</span>
+                                <span class="detail-val" id="detail-support">Basic</span>
+                            </div>
+                        </div>
+
+                        <hr class="divider">
+
+                        <form class="contact-mini-form" id="contact-form" onsubmit="event.preventDefault(); handleEstimateSubmit();">
+                            <input type="email" placeholder="Enter your email" required class="input-field" id="estimator-email">
+                            <button type="submit" class="btn btn-primary btn-block">Lock in Estimate</button>
+                        </form>
+                        <p class="success-message" id="estimator-success">✓ Estimate locked! We'll reach out to this email within 24 hours.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer" id="contact">
+        <div class="footer-container">
+            <div class="footer-brand">
+                <a href="#" class="logo">
+                    <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <rect width="32" height="32" rx="8" fill="url(#logo-gradient-footer)"/>
+                        <path d="M9 22V10H13.5C15.9853 10 18 12.0147 18 14.5C18 16.9853 15.9853 19 13.5 19H11V22H9Z" fill="white"/>
+                        <path d="M16 22L21 10H23L18 22H16Z" fill="white" opacity="0.8"/>
+                        <defs>
+                            <linearGradient id="logo-gradient-footer" x1="0" y1="0" x2="32" y2="32" gradientUnits="userSpaceOnUse">
+                                <stop stop-color="#6366F1"/>
+                                <stop offset="1" stop-color="#06B6D4"/>
+                            </linearGradient>
+                        </defs>
+                    </svg>
+                    <span>Decodelabs</span>
+                </a>
+                <p class="footer-tagline">Building the infrastructure of digital commerce and intelligent applications.</p>
+                <div class="social-links">
+                    <a href="#" class="social-link" aria-label="Twitter">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"/>
+                        </svg>
+                    </a>
+                    <a href="#" class="social-link" aria-label="GitHub">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/>
+                        </svg>
+                    </a>
+                    <a href="#" class="social-link" aria-label="LinkedIn">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/>
+                            <rect x="2" y="9" width="4" height="12"/>
+                            <circle cx="4" cy="4" r="2"/>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+
+            <div class="footer-links-grid">
+                <div class="footer-column">
+                    <h4 class="footer-title">Agency</h4>
+                    <ul>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#features">Work</a></li>
+                        <li><a href="#estimator">Pricing</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4 class="footer-title">Company</h4>
+                    <ul>
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Careers</a></li>
+                        <li><a href="#">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4 class="footer-title">Subscribe to Newsletter</h4>
+                    <p class="newsletter-text">Stay up to date with the latest web standards and AI features.</p>
+                    <form class="newsletter-form" onsubmit="event.preventDefault(); alert('Subscribed successfully!'); this.reset();">
+                        <input type="email" placeholder="Your email" required class="input-field">
+                        <button type="submit" class="btn btn-primary" style="padding: 10px 16px;">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <line x1="22" y1="2" x2="11" y2="13"/>
+                                <polygon points="22 2 15 22 11 13 2 9 22 2"/>
+                            </svg>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div class="footer-bottom-container">
+                <p>&copy; 2026 Decodelabs. All rights reserved.</p>
+                <div class="footer-legal">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
