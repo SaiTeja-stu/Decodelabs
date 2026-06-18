@@ -1,0 +1,11 @@
+{
+  "name": "project2-backend",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Serverless Node.js backend API for Project 2, ready to deploy on Vercel.",
+  "scripts": {
+    "dev": "vercel dev",
+    "test": "node test-handler.js"
+  }
+}

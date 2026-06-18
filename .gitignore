@@ -1,0 +1,16 @@
+# Dependency directories
+node_modules/
+
+# Vercel local cache and builds
+.vercel/
+
+# Environment variables / secrets
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# OS files
+.DS_Store
+Thumbs.db
