@@ -1,0 +1,47 @@
+[
+  {
+    "id": "EST-4029",
+    "name": "Sarah Jenkins",
+    "email": "sarah.j@techstart.io",
+    "projectType": "fullstack",
+    "pages": 8,
+    "timelineWeeks": 6,
+    "addons": {
+      "authAndDatabase": true,
+      "seoOptimization": true,
+      "prioritySupport": false
+    },
+    "estimatedPrice": "$8,500",
+    "createdAt": "2026-06-23T06:14:24.027Z"
+  },
+  {
+    "id": "EST-8192",
+    "name": "Marcus Aurelius",
+    "email": "marcus@rome.net",
+    "projectType": "ai-app",
+    "pages": 12,
+    "timelineWeeks": 8,
+    "addons": {
+      "authAndDatabase": true,
+      "seoOptimization": false,
+      "prioritySupport": true
+    },
+    "estimatedPrice": "$14,800",
+    "createdAt": "2026-06-23T04:59:24.027Z"
+  },
+  {
+    "id": "EST-2884",
+    "name": "John Doe",
+    "email": "john.doe@decode.com",
+    "projectType": "fullstack",
+    "pages": 10,
+    "timelineWeeks": 5,
+    "addons": {
+      "authAndDatabase": true,
+      "seoOptimization": true,
+      "prioritySupport": false
+    },
+    "estimatedPrice": "$7,800",
+    "createdAt": "2026-06-23T06:59:24.038Z"
+  }
+]

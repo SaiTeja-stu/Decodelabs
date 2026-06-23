@@ -1,4 +1,16 @@
 document.addEventListener('DOMContentLoaded', () => {
+    // Test GET API connection on page load
+    fetch("http://localhost:3000/api", {
+      method: "GET"
+    })
+    .then(res => res.json())
+    .then(data => {
+      console.log("Initial GET /api response:", data);
+    })
+    .catch(err => {
+      console.warn("Could not connect to local API server (GET /api):", err.message);
+    });
+
     // ----------------------------------------------------
     // 1. Mobile Navigation Menu Toggle
     // ----------------------------------------------------
@@ -204,8 +216,60 @@ function handleEstimateSubmit() {
     const miniForm = document.getElementById('contact-form');
 
     if (emailInput && emailInput.value && successMsg && miniForm) {
-        // Simple success display simulation
-        miniForm.style.display = 'none';
-        successMsg.style.display = 'block';
+        // Collect form data
+        const projectTypeBtn = document.querySelector('.type-btn.active');
+        const projectType = projectTypeBtn ? projectTypeBtn.getAttribute('data-type') : 'unknown';
+        const pagesInput = document.getElementById('screens-range');
+        const pages = pagesInput ? parseInt(pagesInput.value) : 5;
+        const timelineInput = document.getElementById('timeline-range');
+        const timelineWeeks = timelineInput ? parseInt(timelineInput.value) : 6;
+        const authCheckbox = document.getElementById('add-auth');
+        const addAuth = authCheckbox ? authCheckbox.checked : false;
+        const seoCheckbox = document.getElementById('add-seo');
+        const addSeo = seoCheckbox ? seoCheckbox.checked : false;
+        const supportCheckbox = document.getElementById('add-support');
+        const addSupport = supportCheckbox ? supportCheckbox.checked : false;
+        const priceElement = document.getElementById('price-display');
+        const estimatedPrice = priceElement ? priceElement.textContent.trim() : '0';
+
+        const formData = {
+            email: emailInput.value.trim(),
+            projectType,
+            pages,
+            timelineWeeks,
+            addons: {
+                authAndDatabase: addAuth,
+                seoOptimization: addSeo,
+                prioritySupport: addSupport
+            },
+            estimatedPrice: `$${estimatedPrice}`
+        };
+
+        console.log("Submitting form data to backend...", formData);
+
+        // Submit via POST API
+        fetch("http://localhost:3000/api/submit", {
+            method: "POST",
+            headers: {
+                "Content-Type": "application/json"
+            },
+            body: JSON.stringify(formData)
+        })
+        .then(res => {
+            if (!res.ok) {
+                throw new Error(`Server returned status ${res.status}`);
+            }
+            return res.json();
+        })
+        .then(data => {
+            console.log("POST /api/submit response:", data);
+            // Hide form and show success message
+            miniForm.style.display = 'none';
+            successMsg.style.display = 'block';
+        })
+        .catch(err => {
+            console.error("Error submitting estimate:", err);
+            alert("Failed to submit estimate. Make sure the backend server is running on http://localhost:3000.");
+        });
     }
 }
